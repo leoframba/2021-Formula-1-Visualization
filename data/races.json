@@ -1,0 +1,337 @@
+[
+  {
+    "id": "bahrain",
+    "round": 1,
+    "title": "Race 1 — 2021 Bahrain Grand Prix",
+    "navLabel": "R1 — Bahrain GP",
+    "containerId": "d3-container-RaceTraceBahrain",
+    "lapCsv": "data/races/bahrain/laps.csv",
+    "resultsCsv": "data/races/bahrain/results.csv",
+    "safetyCars": [
+      [
+        1,
+        3
+      ]
+    ],
+    "redFlags": [],
+    "annotation": "Hamilton edged Verstappen by 0.745s after a late undercut battle. An early safety car (laps 1–3) shuffled strategy; watch how the Mercedes and Red Bull delta lines stay locked together through the final stint."
+  },
+  {
+    "id": "emilia",
+    "round": 2,
+    "title": "Race 2 — 2021 Emilia Romagna Grand Prix",
+    "navLabel": "R2 — Emilia Romagna GP",
+    "containerId": "d3-container-RaceTraceEmilia",
+    "lapCsv": "data/races/emilia/laps.csv",
+    "resultsCsv": "data/races/emilia/results.csv",
+    "safetyCars": [
+      [
+        1,
+        6
+      ]
+    ],
+    "redFlags": [
+      33
+    ],
+    "annotation": "Verstappen won from P3 after Hamilton spun at Tinto and recovered to P2. A red flag on lap 33 reset the field; the restart is the clearest jump in the delta chart."
+  },
+  {
+    "id": "port",
+    "round": 3,
+    "title": "Race 3 — 2021 Portuguese Grand Prix",
+    "navLabel": "R3 — Portuguese GP",
+    "containerId": "d3-container-RaceTracePort",
+    "lapCsv": "data/races/port/laps.csv",
+    "resultsCsv": "data/races/port/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "Hamilton controlled the race from pole while Bottas completed a Mercedes 1–2. The delta lines stay relatively stable — a processional race with limited on-track drama."
+  },
+  {
+    "id": "spanish",
+    "round": 4,
+    "title": "Race 4 — 2021 Spanish Grand Prix",
+    "navLabel": "R4 — Spanish GP",
+    "containerId": "d3-container-RaceTraceSpanish",
+    "lapCsv": "data/races/spanish/laps.csv",
+    "resultsCsv": "data/races/spanish/results.csv",
+    "safetyCars": [
+      [
+        7,
+        10
+      ]
+    ],
+    "redFlags": [],
+    "annotation": "Hamilton overtook Verstappen after a mid-race undercut. The safety car window (laps 7–10) and the subsequent Mercedes pace swing are the key story on the chart."
+  },
+  {
+    "id": "monaco",
+    "round": 5,
+    "title": "Race 5 — 2021 Monaco Grand Prix",
+    "navLabel": "R5 — Monaco GP",
+    "containerId": "d3-container-RaceTraceMonaco",
+    "lapCsv": "data/races/monaco/laps.csv",
+    "resultsCsv": "data/races/monaco/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "Perez took his first Red Bull win after Leclerc failed to start from pole. Street-circuit racing means little overtaking — the delta gaps stay wide once positions settle."
+  },
+  {
+    "id": "azer",
+    "round": 6,
+    "title": "Race 6 — 2021 Azerbaijan Grand Prix",
+    "navLabel": "R6 — Azerbaijan GP",
+    "containerId": "d3-container-RaceTraceAzer",
+    "lapCsv": "data/races/azer/laps.csv",
+    "resultsCsv": "data/races/azer/results.csv",
+    "safetyCars": [
+      [
+        31,
+        35
+      ],
+      [
+        46,
+        48
+      ]
+    ],
+    "redFlags": [
+      48
+    ],
+    "annotation": "Verstappen crashed from the lead with a late tyre failure; Hamilton then stalled at the restart. Perez inherited the win — one of the season’s wildest finishes."
+  },
+  {
+    "id": "french",
+    "round": 7,
+    "title": "Race 7 — 2021 French Grand Prix",
+    "navLabel": "R7 — French GP",
+    "containerId": "d3-container-RaceTraceFrench",
+    "lapCsv": "data/races/french/laps.csv",
+    "resultsCsv": "data/races/french/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "Verstappen retook the lead from Hamilton with an aggressive undercut. Watch the Red Bull line climb through the mid-race pit cycle as the championship swing begins."
+  },
+  {
+    "id": "styria",
+    "round": 8,
+    "title": "Race 8 — 2021 Styrian Grand Prix",
+    "navLabel": "R8 — Styrian GP",
+    "containerId": "d3-container-RaceTraceStyrian",
+    "lapCsv": "data/races/styria/laps.csv",
+    "resultsCsv": "data/races/styria/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "Verstappen dominated at the Red Bull Ring. A clean race with few interruptions — the delta chart shows Red Bull pulling clear while Mercedes manage a gap behind."
+  },
+  {
+    "id": "austria",
+    "round": 9,
+    "title": "Race 9 — 2021 Austrian Grand Prix",
+    "navLabel": "R9 — Austrian GP",
+    "containerId": "d3-container-RaceTraceAustria",
+    "lapCsv": "data/races/austria/laps.csv",
+    "resultsCsv": "data/races/austria/results.csv",
+    "safetyCars": [
+      [
+        1,
+        3
+      ]
+    ],
+    "redFlags": [],
+    "annotation": "Back-to-back Red Bull Ring races ended with another Verstappen win. Norris finished P3 for McLaren; the early safety car compressed the opening stint."
+  },
+  {
+    "id": "british",
+    "round": 10,
+    "title": "Race 10 — 2021 British Grand Prix",
+    "navLabel": "R10 — British GP",
+    "containerId": "d3-container-RaceTraceBritish",
+    "lapCsv": "data/races/british/laps.csv",
+    "resultsCsv": "data/races/british/results.csv",
+    "safetyCars": [
+      [
+        5,
+        9
+      ]
+    ],
+    "redFlags": [
+      2
+    ],
+    "annotation": "Hamilton and Verstappen collided at Copse, triggering a red flag. Hamilton recovered to win on home soil while Verstappen scored zero — a pivotal championship moment."
+  },
+  {
+    "id": "hung",
+    "round": 11,
+    "title": "Race 11 — 2021 Hungarian Grand Prix",
+    "navLabel": "R11 — Hungarian GP",
+    "containerId": "d3-container-RaceTraceHung",
+    "lapCsv": "data/races/hung/laps.csv",
+    "resultsCsv": "data/races/hung/results.csv",
+    "safetyCars": [
+      [
+        1,
+        2
+      ]
+    ],
+    "redFlags": [
+      2
+    ],
+    "annotation": "A first-lap pile-up and red flag reshuffled the grid. Ocon won for Alpine; Hamilton charged from the back to P2 after a wet-to-dry tyre gamble went wrong for Mercedes."
+  },
+  {
+    "id": "belg",
+    "round": 12,
+    "title": "Race 12 — 2021 Belgian Grand Prix",
+    "navLabel": "R12 — Belgian GP",
+    "cancelled": true,
+    "annotation": "Heavy rain at Spa led to a farcical two-lap race behind the safety car. Half points were awarded; Verstappen was classified the winner without a green-flag lap."
+  },
+  {
+    "id": "dutch",
+    "round": 13,
+    "title": "Race 13 — 2021 Dutch Grand Prix",
+    "navLabel": "R13 — Dutch GP",
+    "containerId": "d3-container-RaceTraceDutch",
+    "lapCsv": "data/races/dutch/laps.csv",
+    "resultsCsv": "data/races/dutch/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "F1 returned to Zandvoort; Verstappen won in front of an orange home crowd. Hamilton finished P2 — the delta lines show how little either driver could pull away."
+  },
+  {
+    "id": "italy",
+    "round": 14,
+    "title": "Race 14 — 2021 Italian Grand Prix",
+    "navLabel": "R14 — Italian GP",
+    "containerId": "d3-container-RaceTraceItaly",
+    "lapCsv": "data/races/italy/laps.csv",
+    "resultsCsv": "data/races/italy/results.csv",
+    "safetyCars": [
+      [
+        25,
+        31
+      ]
+    ],
+    "redFlags": [],
+    "annotation": "Hamilton and Verstappen collided again at the Monza pit exit and both retired. Ricciardo led a McLaren 1–2 — the safety car period marks the championship contenders’ exit."
+  },
+  {
+    "id": "russian",
+    "round": 15,
+    "title": "Race 15 — 2021 Russian Grand Prix",
+    "navLabel": "R15 — Russian GP",
+    "containerId": "d3-container-RaceTraceRussia",
+    "lapCsv": "data/races/russian/laps.csv",
+    "resultsCsv": "data/races/russian/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "Late rain flipped the race: Hamilton pitted for intermediates and won his 100th Grand Prix. Norris stayed out too long on slicks and slipped from a likely first win to P7."
+  },
+  {
+    "id": "turk",
+    "round": 16,
+    "title": "Race 16 — 2021 Turkish Grand Prix",
+    "navLabel": "R16 — Turkish GP",
+    "containerId": "d3-container-RaceTraceTurk",
+    "lapCsv": "data/races/turk/laps.csv",
+    "resultsCsv": "data/races/turk/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "Bottas won on a drying Istanbul track where tyre management ruled. Hamilton finished P5 after a late pit stop for the fastest lap — a points-management race more than a fight for the win."
+  },
+  {
+    "id": "us",
+    "round": 17,
+    "title": "Race 17 — 2021 United States Grand Prix",
+    "navLabel": "R17 — United States GP",
+    "containerId": "d3-container-RaceTraceUS",
+    "lapCsv": "data/races/us/laps.csv",
+    "resultsCsv": "data/races/us/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "Verstappen held off Hamilton at COTA after a close strategic fight. Perez completed the podium; the delta chart shows the lead changing hands around the pit stops."
+  },
+  {
+    "id": "mexico",
+    "round": 18,
+    "title": "Race 18 — 2021 Mexico City Grand Prix",
+    "navLabel": "R18 — Mexico City GP",
+    "containerId": "d3-container-RaceTraceMexico",
+    "lapCsv": "data/races/mexico/laps.csv",
+    "resultsCsv": "data/races/mexico/results.csv",
+    "safetyCars": [
+      [
+        1,
+        4
+      ]
+    ],
+    "redFlags": [],
+    "annotation": "Verstappen converted pole into a controlled win at altitude. An early safety car bunched the field; Red Bull’s race pace afterward kept Mercedes at arm’s length."
+  },
+  {
+    "id": "brazil",
+    "round": 19,
+    "title": "Race 19 — 2021 São Paulo Grand Prix",
+    "navLabel": "R19 — São Paulo GP",
+    "containerId": "d3-container-RaceTraceBrazil",
+    "lapCsv": "data/races/brazil/laps.csv",
+    "resultsCsv": "data/races/brazil/results.csv",
+    "safetyCars": [
+      [
+        5,
+        9
+      ]
+    ],
+    "redFlags": [],
+    "annotation": "Hamilton recovered from a sprint-race penalty and a grid drop to win after overtaking Verstappen. One of the season’s best drives — watch the Mercedes line climb through the pack."
+  },
+  {
+    "id": "qatar",
+    "round": 20,
+    "title": "Race 20 — 2021 Qatar Grand Prix",
+    "navLabel": "R20 — Qatar GP",
+    "containerId": "d3-container-RaceTraceQatar",
+    "lapCsv": "data/races/qatar/laps.csv",
+    "resultsCsv": "data/races/qatar/results.csv",
+    "safetyCars": [],
+    "redFlags": [],
+    "annotation": "Hamilton won Qatar’s first Grand Prix from pole. Alonso finished P3 for Alpine; the race was largely about tyre wear on a brand-new desert circuit."
+  },
+  {
+    "id": "saudi",
+    "round": 21,
+    "title": "Race 21 — 2021 Saudi Arabian Grand Prix",
+    "navLabel": "R21 — Saudi Arabian GP",
+    "containerId": "d3-container-RaceTraceSaudi",
+    "lapCsv": "data/races/saudi/laps.csv",
+    "resultsCsv": "data/races/saudi/results.csv",
+    "safetyCars": [
+      [
+        9,
+        14
+      ]
+    ],
+    "redFlags": [
+      13,
+      15
+    ],
+    "annotation": "Multiple red flags and safety cars turned Jeddah into chaos. Hamilton won after a late duel with Verstappen, setting up a winner-takes-all finale in Abu Dhabi."
+  },
+  {
+    "id": "abu",
+    "round": 22,
+    "title": "Race 22 — 2021 Abu Dhabi Grand Prix",
+    "navLabel": "R22 — Abu Dhabi GP",
+    "containerId": "d3-container-RaceTraceAbu",
+    "lapCsv": "data/races/abu/laps.csv",
+    "resultsCsv": "data/races/abu/results.csv",
+    "safetyCars": [
+      [
+        53,
+        57
+      ]
+    ],
+    "redFlags": [],
+    "annotation": "A late safety car and controversial restart handed Verstappen the title on the final lap. Hamilton had controlled the race until lap 53 — the yellow band marks the championship-deciding moment."
+  }
+]

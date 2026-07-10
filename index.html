@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2021 Formula 1 Season — Data Visualization</title>
+  <meta name="description"
+    content="Interactive D3.js recap of the 2021 Formula 1 season: circuit map, race delta-time traces, and a laps-per-position heatmap.">
+  <meta property="og:title" content="2021 Formula 1 Season — Data Visualization">
+  <meta property="og:description"
+    content="Explore the 2021 F1 season through interactive race traces, a world circuit map, and a season heatmap.">
+  <meta property="og:image" content="IntroPic.jpeg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+  <main>
+    <div class="content">
+      <header class="site-header">
+        <h1>2021 Formula 1 Season Recap</h1>
+        <p class="byline">By Leonardo Framba</p>
+        <p class="tagline">Interactive race traces, circuit map, and season heatmap — built to read the year the way a
+          pit wall does.</p>
+      </header>
+
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <figure class="intro-figure">
+          <img src="IntroPic.jpeg" alt="Formula 1 cars racing wheel to wheel during the 2021 season" width="1200"
+            height="675" fetchpriority="high">
+        </figure>
+        <div class="intro-copy">
+          <p>
+            Formula 1 is the pinnacle of motorsport: two-car teams contest a championship across a season of Grands
+            Prix, with points awarded by finishing position.
+            Unlike most sports, the product itself keeps changing — regulations, aerodynamics, and tyre compounds shift
+            the competitive order year to year.
+          </p>
+          <p>
+            Alongside every driver is a pit wall of engineers watching lap times, gaps, and tyre life in real time.
+            This project approaches the 2021 season from that data-first perspective: delta-time race traces for each
+            round, a world map of the calendar, and a heatmap of where drivers spent their laps.
+          </p>
+        </div>
+      </section>
+
+      <section id="circMap">
+        <h2>Circuit Map</h2>
+        <div id="d3-container-CircuitMap"></div>
+        <p class="annotation">
+          Green markers are 2021 calendar rounds; red markers are circuits that were on the books but cancelled (mostly
+          COVID-related).
+          Click a country to zoom, or use the schedule table to jump to that race’s chart.
+        </p>
+      </section>
+
+      <section id="races">
+        <h2>Race Charts</h2>
+        <p class="annotation">
+          Each chart plots every driver’s cumulative race time as a delta against a median “ghost car.”
+          Lines above zero are ahead of the field median; dashed lines mark drivers who did not finish.
+          Click a driver in the legend or results table to hide or highlight their path.
+        </p>
+        <!-- Race sections injected by js/main.js -->
+      </section>
+
+      <section id="heatmap" class="heatmap">
+        <h2>Laps Per Position Heatmap</h2>
+        <div id="d3-container-Heatmap"></div>
+        <p class="annotation">
+          Drivers are ordered by average lap position across the season.
+          Brighter cells mean more laps spent in that place — a compact view of who lived at the front versus who spent
+          Sundays midfield or recovering from trouble.
+        </p>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Data derived from the
+          <a href="http://ergast.com/mrd/" rel="noopener noreferrer">Ergast Formula One API</a>
+          (2021 season). World map geometries from
+          <a href="https://www.naturalearthdata.com/" rel="noopener noreferrer">Natural Earth</a>.
+          Visualizations built with <a href="https://d3js.org/" rel="noopener noreferrer">D3.js</a>.
+        </p>
+      </footer>
+    </div>
+
+    <nav class="section-nav" aria-label="Page sections">
+      <ol>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#circMap">Circuit Map</a></li>
+        <li>
+          <a href="#races">Race Charts</a>
+          <ul id="race-nav-list"></ul>
+        </li>
+        <li><a href="#heatmap">Laps Per Position Heatmap</a></li>
+      </ol>
+    </nav>
+  </main>
+
+  <script src="js/CircuitMap.js"></script>
+  <script src="js/HeatLap.js"></script>
+  <script src="js/RaceTrace.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

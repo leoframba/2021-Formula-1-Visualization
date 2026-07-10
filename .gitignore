@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs & local env
+*.log
+.env
+.env.*
+
+# Dependencies / build (if added later)
+node_modules/
+dist/
+.cache/

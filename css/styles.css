@@ -1,0 +1,382 @@
+:root {
+  --bg: #f6f4f1;
+  --bg-accent: #ebe6df;
+  --ink: #1a1a1a;
+  --ink-muted: #4a4a4a;
+  --accent: #e10600;
+  --accent-soft: #fee8c8;
+  --border: #d8d2c8;
+  --nav-width: 14rem;
+  --content-max: 90rem;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, #ffd6d3 0%, transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, #dfe8f5 0%, transparent 50%),
+    var(--bg);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  margin: 0 0 0.35rem;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin: 0 0 1rem;
+}
+
+.site-header {
+  padding: 2.5rem 0 1rem;
+  border-bottom: 3px solid var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.byline {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 1.05rem;
+}
+
+.tagline {
+  margin: 0.75rem 0 0;
+  max-width: 42rem;
+  color: var(--ink-muted);
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--nav-width);
+  gap: 2rem;
+  max-width: var(--content-max);
+  width: min(96%, var(--content-max));
+  margin: 0 auto;
+  padding: 0 0 4rem;
+}
+
+.content {
+  min-width: 0;
+}
+
+section {
+  padding: 2rem 0 3rem;
+  border-bottom: 1px solid var(--border);
+}
+
+#races {
+  padding-bottom: 1rem;
+}
+
+.race-section {
+  padding: 1.5rem 0 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+section:last-child,
+.race-section:last-child {
+  border-bottom: none;
+}
+
+.intro-copy {
+  max-width: 48rem;
+}
+
+.intro-figure {
+  margin: 1.25rem 0 1.5rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.intro-figure img {
+  width: 100%;
+  max-height: 28rem;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.annotation,
+.cancelled-note {
+  max-width: 48rem;
+  margin: 1rem 0 0;
+  color: var(--ink-muted);
+}
+
+.cancelled-note {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Chart containers */
+#d3-container-CircuitMap,
+.raceTrace,
+#d3-container-Heatmap {
+  width: 100%;
+  font-size: 0;
+}
+
+#d3-container-CircuitMap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(16rem, 0.9fr);
+  grid-template-rows: auto auto;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+#d3-container-CircuitMap .circuit-map {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#d3-container-CircuitMap .circuit-toolbar {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+#d3-container-CircuitMap .circuit-table {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  justify-self: stretch;
+}
+
+.raceTrace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 0.85fr);
+  grid-template-rows: auto auto;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.raceTrace .race-chart {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.raceTrace .race-legend {
+  grid-column: 1;
+  grid-row: 2;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.raceTrace .race-results {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.circuit-map,
+.circuit-toolbar,
+.circuit-table,
+.race-chart,
+.race-legend,
+.race-results,
+.heatmap-chart {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+
+.circuit-table,
+.race-results,
+.race-legend,
+.heatmap-chart {
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 10;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+}
+
+.background {
+  fill: steelblue;
+  fill-opacity: 0.35;
+  pointer-events: all;
+}
+
+.heatmap .yAxis path,
+.heatmap .xAxis path,
+#d3-container-Heatmap .yAxis path,
+#d3-container-Heatmap .xAxis path {
+  display: none;
+}
+
+#y_axis line,
+#x_axis line {
+  stroke: silver;
+  opacity: 0.35;
+}
+
+/* Sidebar */
+.section-nav {
+  position: sticky;
+  top: 1.25rem;
+  align-self: start;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  padding: 0.75rem 0 0.75rem 0.9rem;
+  border-left: 3px solid var(--border);
+  font-size: 0.92rem;
+}
+
+.section-nav a {
+  text-decoration: none;
+  display: block;
+  padding: 0.2rem 0;
+  color: var(--ink-muted);
+  transition: color 120ms ease, transform 120ms ease;
+}
+
+.section-nav a:hover,
+.section-nav a:focus-visible {
+  color: var(--ink);
+  transform: translateX(2px);
+}
+
+.section-nav li.active>a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.section-nav>ol>li {
+  margin: 0 0 0.35rem;
+}
+
+.section-nav ul {
+  margin: 0.25rem 0 0.5rem 0.65rem;
+}
+
+.section-nav ul li {
+  margin: 0;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+}
+
+.site-footer a {
+  color: var(--accent);
+}
+
+.error {
+  color: var(--accent);
+  padding: 1rem;
+  border: 1px solid var(--accent);
+  background: #fff5f5;
+}
+
+@media (max-width: 1100px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .section-nav {
+    position: static;
+    max-height: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    gap: 0.25rem 1rem;
+    border-left: none;
+    border-top: 3px solid var(--border);
+    padding: 1rem 0 0;
+    margin-bottom: 1rem;
+    order: -1;
+  }
+
+  .section-nav>ol {
+    display: contents;
+  }
+
+  .section-nav ul {
+    display: contents;
+  }
+
+  #d3-container-CircuitMap,
+  .raceTrace {
+    grid-template-columns: 1fr;
+  }
+
+  #d3-container-CircuitMap .circuit-map,
+  #d3-container-CircuitMap .circuit-toolbar,
+  #d3-container-CircuitMap .circuit-table,
+  .raceTrace .race-chart,
+  .raceTrace .race-legend,
+  .raceTrace .race-results {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 1.5rem 0 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .section-nav a {
+    transition: none;
+  }
+}
